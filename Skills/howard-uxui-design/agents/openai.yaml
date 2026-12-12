@@ -1,0 +1,7 @@
+interface:
+  display_name: "Howard-Inspired UX/UI Design"
+  short_description: "Design cinematic, readable game and web UI"
+  default_prompt: "Use $howard-uxui-design for this interface."
+
+policy:
+  allow_implicit_invocation: false
