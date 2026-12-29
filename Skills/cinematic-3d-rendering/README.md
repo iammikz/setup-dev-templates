@@ -2,8 +2,7 @@
 Copy this entire directory into your Codex skills directory (for example ~/.agents/skills/ or a repository's .agents/skills/ where supported). Invoke explicitly with $cinematic-3d-rendering. ChatGPT skill import availability varies by host; the folder is portable source, not an installed skill.
 
 ## Examples
-
-The original 23-file package contained standalone Three.js and React Three Fiber examples and a GLSL snippet. The installed ChatGPT export available here contains the technical guide and references, but source-code files could not be retrieved. This copy intentionally omits incomplete example projects. Restore the original example directories from the source ZIP before attempting their build or runtime checks.
+Each example is a standalone Vite project. Review dependencies before installing. Run `npm install`, `npm run build`, then `npm run dev` from its folder. Stop the server after testing. The Three.js example toggles baseline/enhanced terrain, planar reflections and distance fog; orbit and resize are supported. The R3F example demonstrates instancing, shadows, fog and reduced-motion-aware camera animation. The GLSL file is an integration snippet, not a standalone shader program. No scanned assets are bundled; examples use procedural geometry and flat PBR colors. No real volumetric or SSS implementation is claimed.
 
 ## Verification checklist
 - Build both examples and record output.

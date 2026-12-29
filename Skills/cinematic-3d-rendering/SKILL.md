@@ -23,4 +23,4 @@ Audit: diagnose and prioritize without edits. Plan: specify passes, assets, budg
 Use linear-light shading and correct texture color spaces. Avoid fake realism through excessive bloom, fog or saturation. Distinguish real displacement from normal mapping, real volumetric integration from distance fog, and actual subsurface scattering from backlighting approximations. Never assume WebGPU support or API parity. Keep fallback paths. Never invent benchmark results.
 
 ## Output
-Report scene diagnosis, selected techniques, implementation paths, trade-offs, evidence, remaining limitations and next actions. Consult only relevant references. If the original example directories are available, treat them as starter implementations, not production guarantees. See README.md for export status.
+Report scene diagnosis, selected techniques, implementation paths, trade-offs, evidence, remaining limitations and next actions. Consult only relevant references. Examples are starter implementations, not production guarantees.

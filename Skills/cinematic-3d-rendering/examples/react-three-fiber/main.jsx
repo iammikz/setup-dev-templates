@@ -1,0 +1,7 @@
+import React,{useLayoutEffect,useRef} from 'react';
+import {createRoot} from 'react-dom/client';
+import {Canvas,useFrame} from '@react-three/fiber';
+import * as T from 'three';
+function Grove(){const ref=useRef();useLayoutEffect(()=>{const o=new T.Object3D();for(let i=0;i<160;i++){const a=i*2.399963,r=2+Math.sqrt(i)*.65;o.position.set(Math.cos(a)*r,.8,Math.sin(a)*r);o.scale.setScalar(.6+(i%7)*.12);o.rotation.y=a;o.updateMatrix();ref.current.setMatrixAt(i,o.matrix)}ref.current.instanceMatrix.needsUpdate=true;ref.current.computeBoundingSphere()},[]);return <instancedMesh ref={ref} args={[undefined,undefined,160]} castShadow><coneGeometry args={[.55,2,7]}/><meshStandardMaterial color="#456c42" roughness={.9}/></instancedMesh>}
+function CameraMotion(){useFrame(({camera,clock})=>{const t=matchMedia('(prefers-reduced-motion: reduce)').matches?0:clock.elapsedTime*.08;camera.position.set(15*Math.cos(t),9,15*Math.sin(t));camera.lookAt(0,0,0)});return null}
+createRoot(document.getElementById('root')).render(<Canvas shadows dpr={[1,1.5]} camera={{position:[15,9,0],fov:48}}><color attach="background" args={['#b5c9d6']}/><fogExp2 attach="fog" args={['#b5c9d6',.035]}/><hemisphereLight args={['#e3edff','#555544',1.5]}/><directionalLight position={[8,12,5]} intensity={3} castShadow/><Grove/><mesh rotation-x={-Math.PI/2} receiveShadow><planeGeometry args={[50,50]}/><meshStandardMaterial color="#677650"/></mesh><CameraMotion/></Canvas>);
