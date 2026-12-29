@@ -1,0 +1,12 @@
+interface:
+  display_name: manim
+  short_description: Use when a request calls for Manim Community Edition scenes or
+    renders for equations, proofs, graphs, algorithms, or other animated explanations
+    in Python.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

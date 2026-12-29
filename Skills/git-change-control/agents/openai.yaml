@@ -1,0 +1,11 @@
+interface:
+  display_name: git change control
+  short_description: Use when modifying code or files inside a Git repository during
+    development work.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

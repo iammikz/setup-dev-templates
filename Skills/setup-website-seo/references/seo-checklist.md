@@ -1,0 +1,41 @@
+# Required SEO checklist
+
+Assess all 20 items on every invocation. Propose changes only where evidence supports them. Reuse correct existing features; do not add duplicate SEO tags or competing generators. Use current official documentation for framework-specific APIs and search-provider requirements.
+
+| ID | Requirement | Audit and approved implementation guidance |
+| --- | --- | --- |
+| 1 | Build `sitemap.xml` | Check existing CMS/framework generators first. Include absolute canonical production URLs for public, indexable pages returning success. Exclude private, noindex, duplicate, redirected and error routes. Use valid XML and truthful modification dates; split large sitemaps as required. Keep dynamic routes up to date. |
+| 2 | Add `robots.txt` | Check the file served at the site root, crawler rules, and the absolute sitemap reference. Preserve intentional exclusions and allow resources needed to render public pages. Robots rules control crawling; they do not secure private data or reliably prevent indexing. Do not put a `noindex` directive in robots.txt. |
+| 3 | Remove accidental `noindex` tags | Check HTML robots tags, bot-specific directives, `X-Robots-Tag` response headers, and environment settings. Propose removal only from pages intended for public production indexing. Preserve private/admin/account, staging and other intentionally excluded routes. Resolve conflicting crawl/indexing directives deliberately. |
+| 4 | Add canonical tags | Check one effective canonical per indexable page, with an absolute HTTPS production URL where HTTPS works. Use self-canonicals for unique content and deliberate targets for real duplicates. Preserve distinct pagination/content. Align redirects, sitemap and internal links; do not canonicalize unrelated pages to the homepage. |
+| 5 | Add meta titles | Audit the actual HTML `<title>`, not a nonstandard meta-title tag. Draft unique, accurate, useful titles from verified page/business content. Prevent inherited duplicate titles. Prioritize readability and intent over keyword stuffing or rigid character counts. |
+| 6 | Add meta descriptions | Draft distinct, truthful descriptions matching each public page and its audience. Avoid unsupported claims and keyword repetition. Treat length as an editorial guideline; search engines may generate a different snippet. |
+| 7 | Use one H1 per page | Count H1 elements in the rendered page, including shared layouts and responsive duplicates. Propose exactly one meaningful primary H1 per page as this project's convention. Preserve appearance with CSS when changing semantics; do not present H1 count as a guaranteed ranking rule. |
+| 8 | Fix heading hierarchy | Check H1/H2/H3 nesting and meaningful section labels. Repair confusing hierarchy and headings chosen solely for font size. Preserve semantic sections and visual design. |
+| 9 | Add image alt text | Inspect images in context. Write concise descriptions for informative images and useful accessible names for image links/buttons. Use `alt=""` for decorative images. Do not invent unseen image content or stuff keywords into alt text. |
+| 10 | Add schema markup | Choose suitable structured-data types from verified visible content: organization/business, breadcrumbs, products or articles as applicable. Prefer the site's existing method, commonly JSON-LD. Do not invent reviews, ratings, prices or business details. Validate syntax and applicable feature requirements; rich results are not guaranteed. |
+| 11 | Add internal links | Identify orphan pages and useful contextual relationships. Propose crawlable links with meaningful anchor text to relevant public canonical destinations. Avoid artificial keyword-heavy links and links exposing private pages. |
+| 12 | Fix broken links | Check internal URLs, images, assets, anchors and relevant external destinations. Distinguish real 404/410 responses from timeouts, access denials and crawler restrictions. Replace with verified relevant destinations, remove obsolete links, or use deliberate redirects; preserve genuine error responses rather than redirecting every miss to the homepage. |
+| 13 | Compress all images | Inventory all site images and identify unnecessary bytes or oversized dimensions. Propose appropriately sized responsive images and suitable formats such as WebP/AVIF where supported. Keep optimized files unchanged; optimize vectors as vectors. Preserve source assets, quality, transparency, animation and branding; do not blindly recompress or discard originals. Verify output and references. |
+| 14 | Improve Core Web Vitals | Measure before proposing specific fixes. Use current LCP, INP and CLS definitions; current good field thresholds at the 75th percentile are LCP ≤2.5 s, INP ≤200 ms, CLS ≤0.1. Separate mobile/desktop and lab/field evidence. Target observed loading, interactivity and layout problems; do not lazy-load the primary LCP image. Lighthouse/TBT is not proof of passing field INP. |
+| 15 | Fix mobile responsiveness | Check representative pages at narrow, medium and wide widths, including navigation, forms, text, images and overflow. Verify viewport configuration, usable controls and content parity. Preserve functionality and avoid unsupported visual redesigns. If runtime inspection is unavailable, mark the result unverified. |
+| 16 | Enforce HTTPS | Check certificates, HTTP-to-HTTPS behavior, mixed content, and secure canonical URLs. Before redirecting, verify HTTPS works and identify the hosting/proxy layer to prevent loops. Propose permanent redirects and secure asset URLs. Hosting/DNS changes require approved scope and access; do not blindly enable HSTS/preload. |
+| 17 | Clean up URL slugs | Prefer descriptive, stable slugs and a consistent URL policy. For existing URLs, present an explicit old→new map with permanent redirects, updated internal links/canonicals/sitemaps, and query handling. Preserve functional parameters and existing inbound links. Avoid unnecessary changes to working indexed URLs. |
+| 18 | Add `og:image` | Check a publicly accessible absolute image URL and suitable social preview. Reuse approved branding; verify image response, type, dimensions and appearance. Align supporting Open Graph metadata where needed. Request missing assets or propose their creation instead of leaving placeholder URLs or inventing an image. |
+| 19 | Verify Search Console | Check verification status only with available evidence. Choose the correct property: Domain properties use DNS verification; URL-prefix properties may support HTML-file/meta-tag and other approved methods. Use the exact provider-issued token. After approved configuration, require an actual successful ownership check before reporting verification; keep deployed verification material. Then submit/check the sitemap when authorized. Without access, give specific pending steps. |
+| 20 | Build a backlink strategy | Assess audience, niche, relevant publications and useful assets. Propose a practical plan covering legitimate relevant listings, partnerships, original resources and editorial outreach, with priorities, effort, timeline and outcome tracking. Draft outreach only; sending it requires explicit authorization. Avoid bought ranking links, automated spam and manipulative exchanges. Report a strategy separately from backlinks actually acquired. |
+
+## Official references
+
+Reviewed on 2026-10-09. Recheck requirements likely to change when applying this skill.
+
+- [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+- [Sitemap generation](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+- [robots.txt](https://developers.google.com/crawling/docs/robots-txt/create-robots-txt)
+- [noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing)
+- [Canonical URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
+- [Structured-data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
+- [Core Web Vitals](https://web.dev/articles/vitals)
+- [Search Console ownership verification](https://support.google.com/webmasters/answer/9008080)
+- [Google spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
+- [Open Graph protocol](https://ogp.me/)

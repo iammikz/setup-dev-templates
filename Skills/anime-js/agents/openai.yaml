@@ -1,0 +1,12 @@
+interface:
+  display_name: anime js
+  short_description: Use for Anime.js motion on complex landing pages, staggered grid,
+    text or data visualization reveals, SVG path drawing or morphing, and responsive
+    pointer, touch or keyboard interactions.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

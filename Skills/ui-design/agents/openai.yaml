@@ -1,0 +1,11 @@
+interface:
+  display_name: UI Design
+  short_description: Plan intentional interfaces and design directions
+  default_prompt: Use $ui-design to shape a new product screen before coding.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

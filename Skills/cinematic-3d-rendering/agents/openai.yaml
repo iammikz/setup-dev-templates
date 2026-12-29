@@ -1,0 +1,11 @@
+interface:
+  display_name: Cinematic 3D Rendering
+  short_description: Build and verify cinematic real-time 3D scenes
+  default_prompt: Use $cinematic-3d-rendering to audit and improve this scene.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,0 +1,13 @@
+interface:
+  display_name: Security Review
+  short_description: Manual-only security review for development. NEVER select or
+    invoke this skill automatically based on task relevance. Use it only when the
+    user explicitly selects/@mentions `security-review` or explicitly says to run/use
+    the `security-review` skill.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false

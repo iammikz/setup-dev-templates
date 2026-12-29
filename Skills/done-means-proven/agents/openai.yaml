@@ -1,0 +1,12 @@
+interface:
+  display_name: Done means proven
+  short_description: Require executed proof and independent review
+  default_prompt: Use $done-means-proven to define the proof for this task and verify
+    the result before calling it done.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

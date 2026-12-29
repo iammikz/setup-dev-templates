@@ -1,0 +1,12 @@
+interface:
+  display_name: Setup Website SEO
+  short_description: Manual SEO audit with fixes approved before changes
+  default_prompt: Use $setup-website-seo to audit this website against all 20 SEO
+    checks and show proposed fixes before making changes.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

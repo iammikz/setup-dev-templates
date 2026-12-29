@@ -1,0 +1,12 @@
+interface:
+  display_name: UI Audit
+  short_description: Review UI quality, usability, and accessibility
+  default_prompt: Use $ui-audit to critique this page and report evidence without
+    editing it.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

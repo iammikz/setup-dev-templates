@@ -1,0 +1,12 @@
+interface:
+  display_name: analyze-image
+  short_description: Inspect images, screenshots, and visible text
+  default_prompt: Use $analyze-image to analyze this image and explain the important
+    details.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

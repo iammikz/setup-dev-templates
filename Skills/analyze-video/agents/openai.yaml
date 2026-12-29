@@ -1,0 +1,12 @@
+interface:
+  display_name: analyze-video
+  short_description: Analyze videos, reels, scenes, and discussion
+  default_prompt: Use $analyze-video to analyze this video or link and summarize the
+    important details.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

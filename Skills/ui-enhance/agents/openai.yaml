@@ -1,0 +1,11 @@
+interface:
+  display_name: UI Enhance
+  short_description: Refine visuals, motion, responsiveness, and polish
+  default_prompt: Use $ui-enhance to polish this component without changing its behavior.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
