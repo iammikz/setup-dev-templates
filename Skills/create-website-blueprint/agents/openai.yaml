@@ -1,6 +1,11 @@
 interface:
   display_name: Create Website Blueprint
-  short_description: Plan and review six website development documents
-  default_prompt: Use $create-website-blueprint to plan this website before implementation.
+  short_description: Create six website documents for review and approval
+  default_prompt: Use $create-website-blueprint to help me define my website and create
+    its six planning documents for review before development.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
 policy:
   allow_implicit_invocation: false
+  products:
+  - chatgpt
